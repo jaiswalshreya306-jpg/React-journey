@@ -1,4 +1,3 @@
-
 const element = <h1 id="title">Hello Coder Army</h1>;
 
 const root = ReactDOM.createRoot(
@@ -6,3 +5,12 @@ const root = ReactDOM.createRoot(
 );
 
 root.render(element);
+
+
+
+
+
+
+  
+
+
