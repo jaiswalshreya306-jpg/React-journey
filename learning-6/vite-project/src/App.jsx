@@ -1,12 +1,10 @@
-
 function App(){
-   let count = 0;
+   return(
+      <>
+      <h1>GitHub user</h1>
+      </>
 
-   return (
-    <>
-    <p>Counter: {count}</p>
-    <button>Increment</button>
-   </>
    )
 }
- export default App; 
+
+  export default App;
